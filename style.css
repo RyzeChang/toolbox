@@ -1,0 +1,34 @@
+:root{color-scheme:dark;--bg:#1b1c1e;--deep:#10201f;--ink:#f1f4f3;--soft:#bfc6c5;--mint:#6adccf;--line:#3a3d40}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic","맑은 고딕",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--mint)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+header,section,footer{padding:clamp(36px,5vw,64px) max(5vw,20px)}
+.in{max-width:980px;margin:0 auto}
+header{padding-bottom:clamp(20px,3vw,32px)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;margin:0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.25;margin:0 0 10px;font-weight:800;letter-spacing:-.015em}
+h3{font-size:19px;margin:28px 0 6px}
+p{margin:0 0 12px}
+header p,.soft,small{color:var(--soft)}
+header p{margin:14px 0 0;font-size:19px}
+small{display:block;font-size:15px}
+.app{border-top:1px solid var(--line)}
+.app .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(20px,5vw,64px);align-items:start}
+.get{display:grid;gap:12px}
+.get a{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 20px;border-radius:12px;background:var(--mint);color:#06211e;font-weight:700;font-size:18px;text-decoration:none}
+.get a:hover{background:#8ce8dd}
+.row{display:flex;flex-wrap:wrap;margin-top:24px}
+.row a{flex:0 1 280px}
+.deep{background:var(--deep)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,64px)}
+ol,ul{margin:8px 0 0;padding-left:1.3em}
+li{margin:0 0 8px}
+ol+p{margin-top:16px}
+p,li{text-wrap:pretty}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th:nth-child(2),td:nth-child(2){width:4em}
+th:nth-child(3),td:nth-child(3){width:9em}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding-block:32px}
+@media(max-width:760px){.app .in,.two{grid-template-columns:minmax(0,1fr)}.row a{flex-basis:100%}h3{margin-top:8px}th:nth-child(2),td:nth-child(2){width:3em}th:nth-child(3),td:nth-child(3){width:6em}}
