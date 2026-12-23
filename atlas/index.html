@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>프로젝트 자료함</title>
-<meta name="description" content="프로젝트 폴더에 흩어진 영상, 캡처, 시안을 찾아 한곳에서 보는 맥용 앱입니다.">
+<meta name="description" content="프로젝트 폴더에 흩어진 영상, 캡처, 시안을 찾아 한곳에서 보는 맥·윈도우용 앱입니다.">
 <meta property="og:title" content="프로젝트 자료함">
 <meta property="og:description" content="프로젝트 폴더에 흩어진 영상, 캡처, 시안을 한곳에서 봅니다.">
 <meta property="og:image" content="app-list.jpg">
@@ -25,12 +25,14 @@ h1{font-size:clamp(34px,5.4vw,56px);line-height:1.1;margin:0;font-weight:800;let
 header p{font-size:clamp(17px,2vw,21px);margin:16px auto 0;max-width:34em;text-wrap:balance}
 .get{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:30px 0 12px}
 .get>*{display:flex;align-items:center;justify-content:center;min-height:58px;min-width:260px;padding:0 28px;border-radius:12px;font-weight:700;font-size:18px;text-decoration:none}
-.mac{background:var(--mint);color:#06211e}
-.mac:hover{background:#8ce8dd}
+.get a{background:var(--mint);color:#06211e}
+.get a:hover{background:#8ce8dd}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 header small{display:block;font-size:14.5px;color:#e3ecea}
 .shot{border-radius:14px;box-shadow:0 30px 80px #000a;border:1px solid #ffffff26}
 header .shot{margin:clamp(32px,5vw,56px) auto 0}
+header .shot+small{margin:14px 0 0;color:var(--soft)}
+.file{white-space:nowrap}
 h2{font-size:clamp(25px,3.2vw,36px);line-height:1.25;margin:0 0 14px;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,7vw,110px);align-items:center}
 .pair .shot{width:100%;max-width:440px}
@@ -59,10 +61,12 @@ footer p{margin:0 0 6px}
   <h1>프로젝트 자료함</h1>
   <p>프로젝트 폴더에 흩어진 영상, 캡처, 시안을 찾아 한곳에서 봅니다.</p>
   <div class="get">
-    <a class="mac" href="https://github.com/RyzeChang/project-atlas/releases/latest/download/ProjectAtlas-mac.dmg">맥용 내려받기</a>
+    <a href="https://github.com/RyzeChang/toolbox/releases/latest/download/ProjectAtlas-mac.dmg">맥용 내려받기</a>
+    <a href="https://github.com/RyzeChang/toolbox/releases/download/atlas-windows-v1.0.0/ProjectAtlas-windows.exe">윈도우용 내려받기</a>
   </div>
-  <small>무료 · 버전 1.1.0 · 4.7MB<br>macOS 14 이상 · 애플 칩과 인텔 맥<br>윈도우용은 준비 중입니다.</small>
+  <small>무료<br>맥 1.1.0 · 5MB · macOS 14 이상, 애플 칩과 인텔 맥<br>윈도우 1.0.0 · 69MB · 윈도우 10·11, 64비트</small>
   <img class="shot" src="app-list.jpg" width="1920" height="1200" alt="영상 목록 화면. 왼쪽에 영상, 캡처, 시안 메뉴가 있고 영상 카드가 날짜별로 놓여 있다.">
+  <small>맥용 화면입니다. 윈도우용도 배치가 거의 같습니다.</small>
 </div></header>
 
 <main>
@@ -96,7 +100,7 @@ footer p{margin:0 0 6px}
 <section class="band steps use" id="install"><div class="in">
   <h2>맥에 설치하기</h2>
   <ol>
-    <li><b>받은 파일 열기</b><span>내려받은 ProjectAtlas-mac.dmg를 두 번 누릅니다.</span></li>
+    <li><b>받은 파일 열기</b><span>내려받은 <span class="file">ProjectAtlas-mac.dmg</span>를 두 번 누릅니다.</span></li>
     <li><b>응용 프로그램으로 옮기기</b><span>열린 창에서 앱을 Applications 폴더로 끌어다 놓습니다.</span></li>
     <li><b>폴더 놓기</b><span>앱을 켜고 프로젝트 폴더를 창에 끌어다 놓습니다. 폴더 접근을 물으면 허용해 주세요. 켤 때 경고가 뜨면 아래 안내를 봐 주세요.</span></li>
   </ol>
@@ -106,13 +110,27 @@ footer p{margin:0 0 6px}
     <p>경고 창을 닫고 <b>시스템 설정 → 개인정보 보호 및 보안</b>을 연 뒤, 아래쪽에서 <b>그래도 열기</b>를 누릅니다. 이 단추는 앱을 열어 본 뒤 한 시간 동안만 보입니다.</p>
   </div>
 </div></section>
+
+<section class="band steps" id="windows"><div class="in">
+  <h2>윈도우에서 열기</h2>
+  <ol>
+    <li><b>파일 옮기기</b><span>설치 과정이 없습니다. 받은 <span class="file">ProjectAtlas-windows.exe</span>를 계속 둘 폴더로 옮깁니다.</span></li>
+    <li><b>실행</b><span>두 번 눌러 엽니다. 관리자 권한은 필요 없습니다. 경고가 뜨면 아래 안내를 봐 주세요.</span></li>
+    <li><b>폴더 놓기</b><span>프로젝트 폴더를 창에 끌어다 놓습니다.</span></li>
+  </ol>
+  <div class="warn">
+    <h3>「Windows의 PC 보호」 창이 뜨면</h3>
+    <p>아직 마이크로소프트의 확인을 받지 않은 앱이라, 처음 한 번은 직접 허용해야 열립니다. <b>추가 정보</b>를 누른 뒤 <b>실행</b>을 누릅니다.</p>
+    <p>회사 보안 정책이나 스마트 앱 컨트롤이 켜진 PC에서는 실행이 막힐 수 있습니다.</p>
+  </div>
+</div></section>
 </main>
 
 <footer class="band"><div class="in">
   <p>폴더를 등록해도 파일은 제자리에 그대로 있습니다. 자료를 인터넷으로 보내지 않고, 사용 기록도 모으지 않습니다.</p>
-  <p>새 버전이 있는지는 하루 한 번 깃허브에서 확인하고, 있으면 받아 둡니다. 앱 메뉴에서 끌 수 있습니다.</p>
-  <p>지울 때는 응용 프로그램 폴더에서 앱을 휴지통으로 옮기면 됩니다. 목록과 즐겨찾기는 사용자 라이브러리의 Application Support/ProjectAtlas 폴더에 남습니다.</p>
-  <p><a href="../">다른 앱 보기</a> · <a href="https://github.com/RyzeChang/project-atlas/releases">이전 버전</a> · 문서 보기에 marked(MIT 라이선스)를 사용합니다. 화면 속 풍경은 소개용으로 만든 예시입니다.</p>
+  <p>새 버전이 있는지는 하루 한 번 깃허브에서 확인하고, 있으면 받아 둡니다. 맥은 앱 메뉴, 윈도우는 「더 보기」에서 끌 수 있습니다.</p>
+  <p>지울 때는 앱을 휴지통으로 옮기면 됩니다. 목록과 즐겨찾기는 맥의 ~/Library/Application Support/ProjectAtlas, 윈도우의 %LOCALAPPDATA%\ProjectAtlas 폴더에 남습니다.</p>
+  <p><a href="../">다른 앱 보기</a> · <a href="https://github.com/RyzeChang/toolbox/releases">이전 버전</a> · 문서 보기에 맥은 marked(MIT 라이선스), 윈도우는 Markdig(BSD 2-Clause 라이선스)를 사용합니다. 화면 그림 속 풍경은 소개용으로 만든 예시입니다.</p>
 </div></footer>
 </body>
 </html>
